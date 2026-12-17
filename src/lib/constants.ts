@@ -3,6 +3,9 @@ export const FORM_SECTION_ID = "consultation";
 export const CLINIC_SECTION_ID = "our-clinic";
 export const FAQ_SECTION_ID = "faq";
 
+/** Sent to the shared GHL form as ?lp= so the "Landing Page" field shows which page a lead came from. */
+export const LANDING_PAGE_LP = "newport beach";
+
 export const HOURS_LABEL = "Monday to Friday, 9 am to 5 pm";
 
 export type ClinicLocation = {
