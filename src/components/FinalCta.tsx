@@ -49,7 +49,7 @@ export default function FinalCta({ page }: { page: LandingContent }) {
             </>
           ) : (
             <>
-              <p>Call and speak with our New Patient Coordinator, {HOURS_LABEL}.</p>
+              <p>Call and speak with our Patient Coordinator, {HOURS_LABEL}.</p>
               <CallButton page={page} variant="blue" />
               <p>
                 After hours, email{" "}
