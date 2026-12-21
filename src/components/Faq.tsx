@@ -13,7 +13,7 @@ export default function Faq({ page }: { page: LandingContent }) {
       <div className="wrap faq-grid">
         <div className="faq-head">
           <h2 id="faq-heading">Common questions</h2>
-          <p>Ask our New Patient Coordinator anything else. The call is free.</p>
+          <p>Ask our Patient Coordinator anything else. The call is free.</p>
           <CallButton page={page} variant="outline" />
         </div>
         <div className="faq-list">

@@ -53,7 +53,7 @@ export const PAGE: LandingContent = {
   ],
   final: {
     heading: "Let’s talk about your child",
-    lead: "Tell our New Patient Coordinator what your family is dealing with and ask anything you like. The consultation is free, with no obligation.",
+    lead: "Tell our Patient Coordinator what your family is dealing with and ask anything you like. The consultation is free, with no obligation.",
     cardHeading: "Find out if you Qualify",
   },
   /**
