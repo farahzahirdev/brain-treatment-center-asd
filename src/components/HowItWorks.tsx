@@ -12,7 +12,7 @@ const STEPS = [
     title: "Record",
     text: "Your child wears a soft cap with sensors while we record brainwaves and heart rhythm. It is painless, and nothing is stimulated.",
     image: eeg,
-    alt: "Child resting in a chair while wearing an EEG sensor cap",
+    alt: "Clinician fitting an EEG sensor cap on a smiling child seated in a chair",
     position: "38% 50%",
   },
   {
