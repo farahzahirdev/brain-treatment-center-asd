@@ -1,3 +1,5 @@
+import { LANDING_PAGE_LP } from "@/lib/constants";
+
 const GHL_IFRAME_RESIZER_ATTR = "data-iframe-resizer-initialized";
 const GHL_HIDE_ATTR = "data-initial-iframe-hidden";
 
@@ -52,8 +54,13 @@ function applyIframeStyles(
 
 export function createGhlFormIframe(config: GhlFormConfig): HTMLIFrameElement {
   const iframe = document.createElement("iframe");
-  // Pass utm_*, gclid etc. straight through to the form's hidden "Params" fields.
-  iframe.src = `https://go.4tms.com/widget/form/${config.id}${window.location.search}`;
+  // Pass utm_*, gclid etc. straight through to the form's hidden "Params" fields,
+  // and tag the submission with this landing page (GHL hidden field, query key "lp").
+  const params = new URLSearchParams(window.location.search);
+  params.set("lp", LANDING_PAGE_LP);
+  // URLSearchParams writes spaces as "+"; use %20 so "newport beach" arrives with its space.
+  const query = params.toString().replace(/\+/g, "%20");
+  iframe.src = `https://go.4tms.com/widget/form/${config.id}?${query}`;
   iframe.id = config.iframeId;
   iframe.title = config.name;
   iframe.setAttribute("data-layout", '{"id":"INLINE"}');
